@@ -1,0 +1,13 @@
+[package]
+name = "neuroevo"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Deterministic, dependency-light neuroevolution core: seeded PCG32 RNG, const-generic fixed-topology MLP, mutation operators. Extracted from antsim2."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+# Pinned to 1.3 to match antsim2: bincode 2.x changed its encoding.
+bincode = "1.3"
